@@ -1,0 +1,25 @@
+# ==========================================
+# Cấu hình bỏ qua file cho STM32CubeIDE / Eclipse
+# ==========================================
+.metadata/
+.settings/
+*.launch
+
+# Bỏ qua các file rác sinh ra trong quá trình Build
+Debug/*.o
+Debug/*.d
+Debug/*.map
+Debug/*.su
+Debug/*.stdout
+
+# Giữ lại file thực thi cần thiết cho Proteus nạp mô phỏng
+!Debug/*.hex
+!Debug/*.elf
+
+# ==========================================
+# Cấu hình bỏ qua file rác / file tạm của Proteus
+# ==========================================
+*.workspace
+*.pdsbak
+*.SDF
+*.tmp
