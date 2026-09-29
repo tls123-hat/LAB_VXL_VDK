@@ -7,7 +7,7 @@ previous exercise can be re-used.
 ![](Picture/Led_Green_Red.png)
 ## Code
 ### Hàm bổ sung
-void display7SEG(int num) {
+void display7SEG(int num) { #hàm ở bài 3, không cần ghi lại report 
     uint8_t segPatterns[10] = {
         0x3F, // 0
         0x06, // 1
