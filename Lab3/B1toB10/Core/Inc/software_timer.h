@@ -8,5 +8,5 @@ extern int timer_flag[NO_OF_TIMERS];
 
 void setTimer(int index, int duration_ms);
 void timerRun(void);
-
+int isTimerExpired(int index);
 #endif

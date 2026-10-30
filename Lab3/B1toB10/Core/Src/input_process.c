@@ -66,8 +66,8 @@ static void enterMode1Normal(void) {
     road1_counter = time_red;
     road2_counter = time_green;
 
-    setTrafficLightRoad1(GPIO_PIN_RESET, GPIO_PIN_SET, GPIO_PIN_SET); // Đ1: Đỏ
-    setTrafficLightRoad2(GPIO_PIN_SET, GPIO_PIN_SET, GPIO_PIN_RESET); // Đ2: Xanh
+    setTrafficLightRoad1(GPIO_PIN_SET, GPIO_PIN_RESET, GPIO_PIN_RESET); // Đ1: Đỏ
+    setTrafficLightRoad2(GPIO_PIN_RESET, GPIO_PIN_RESET, GPIO_PIN_SET); // Đ2: Xanh
 
     updateClockBuffer(road1_counter, road2_counter);
     setTimer(TIMER_TRAFFIC_1S, 1000);
@@ -172,13 +172,13 @@ void fsm_for_input_process(void) {
     if (isTimerExpired(TIMER_7SEG_SCAN)) {
         update7SEG(index_led);
         index_led = (index_led + 1) % 4;
-        setTimer(TIMER_7SEG_SCAN, 50);
+        setTimer(TIMER_7SEG_SCAN, 250);
     }
 
     switch (system_state) {
         case INIT_SYSTEM:
             clearAllTrafficLeds();
-            setTimer(TIMER_7SEG_SCAN, 50);
+            setTimer(TIMER_7SEG_SCAN, 250);
             update7SEG(0);
             enterMode1Normal();
             break;

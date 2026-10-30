@@ -1,6 +1,6 @@
 #include "input_reading.h"
 
-#define DURATION_FOR_AUTO_INCREASING    (1000 / TIMER_CYCLE) // 1 giây (100 lần ngắt 10ms)
+#define DURATION_FOR_AUTO_INCREASING    100 // 1 giây (100 lần ngắt 10ms)
 #define BUTTON_IS_PRESSED               GPIO_PIN_RESET
 #define BUTTON_IS_RELEASED              GPIO_PIN_SET
 
